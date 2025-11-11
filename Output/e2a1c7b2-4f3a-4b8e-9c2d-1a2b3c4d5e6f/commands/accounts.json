@@ -1,0 +1,1 @@
+{"Accounts":[{"AccountNumber":"1234567890","Type":"Checking","Balance":15000.50,"Currency":"USD","OpenedDate":"2010-01-01T00:00:00","Status":"Active","Branch":"Main Branch","IFSC":"IFSC0001","SwiftCode":"SWFTUS33","IsJoint":false,"LastTransactionDate":"2025-10-10T14:45:00"}],"CorrelationId":"e2a1c7b2-4f3a-4b8e-9c2d-1a2b3c4d5e6f","CreatedAt":"2025-10-14T08:36:38.4839313Z"}

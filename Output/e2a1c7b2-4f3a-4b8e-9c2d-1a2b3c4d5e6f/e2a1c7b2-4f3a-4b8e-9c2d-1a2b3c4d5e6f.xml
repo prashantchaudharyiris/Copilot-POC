@@ -1,0 +1,61 @@
+<Client xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <ClientId>e2a1c7b2-4f3a-4b8e-9c2d-1a2b3c4d5e6f</ClientId>
+  <Name>John Doe</Name>
+  <DateOfBirth>1985-07-15T00:00:00</DateOfBirth>
+  <Gender>M</Gender>
+  <Nationality>American</Nationality>
+  <MaritalStatus>Married</MaritalStatus>
+  <Occupation>Software Engineer</Occupation>
+  <Company>Acme Corp</Company>
+  <PhoneNumbers>
+    <PhoneNumber>
+      <Type>Mobile</Type>
+      <CountryCode>+1</CountryCode>
+      <Number>5551234567</Number>
+      <Extension>123</Extension>
+      <IsPrimary>true</IsPrimary>
+      <Verified>true</Verified>
+      <AddedDate>2022-01-01T10:00:00</AddedDate>
+    </PhoneNumber>
+  </PhoneNumbers>
+  <Addresses>
+    <Address>
+      <Type>Home</Type>
+      <Street>123 Main St</Street>
+      <City>Springfield</City>
+      <State>IL</State>
+      <PostalCode>62704</PostalCode>
+      <Country>USA</Country>
+      <Latitude>39.7817</Latitude>
+      <Longitude>-89.6501</Longitude>
+      <IsPrimary>true</IsPrimary>
+      <FromDate>2010-06-01T00:00:00</FromDate>
+      <ToDate xsi:nil="true" />
+    </Address>
+  </Addresses>
+  <EmailAddresses>
+    <Email>
+      <Type>Personal</Type>
+      <Address>john.doe@example.com</Address>
+      <IsPrimary>true</IsPrimary>
+      <Verified>true</Verified>
+      <AddedDate>2012-03-15T08:00:00</AddedDate>
+      <LastUsed>2025-10-14T12:00:00</LastUsed>
+    </Email>
+  </EmailAddresses>
+  <Accounts>
+    <Account>
+      <AccountNumber>1234567890</AccountNumber>
+      <Type>Checking</Type>
+      <Balance>15000.50</Balance>
+      <Currency>USD</Currency>
+      <OpenedDate>2010-01-01T00:00:00</OpenedDate>
+      <Status>Active</Status>
+      <Branch>Main Branch</Branch>
+      <IFSC>IFSC0001</IFSC>
+      <SwiftCode>SWFTUS33</SwiftCode>
+      <IsJoint>false</IsJoint>
+      <LastTransactionDate>2025-10-10T14:45:00</LastTransactionDate>
+    </Account>
+  </Accounts>
+</Client>
